@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADEXFIREMAN Bank - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>ADEXFIREMAN</h2>
+            </div>
+            <nav class="dashboard-nav">
+                <ul>
+                    <li><a href="dashboard.html" class="active"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="withdrawal.html"><i class="fas fa-money-bill-transfer"></i> Withdraw/Transfer</a></li> 
+                    <li><a href="#"><i class="fas fa-file-invoice-dollar"></i> Statements</a></li>
+                    <li><a href="#"><i class="fas fa-user-circle"></i> Profile Settings</a></li>
+                    <li><a href="index.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Log Out</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="top-bar">
+                <h1>Welcome, <span class="user-info">Adexfireman</span></h1>
+                <a href="index.html" class="logout-btn">Log Out</a>
+            </div>
+
+            <section class="account-summary">
+                <div class="card">
+                    <h3>ADEXFIREMAN Checking Account</h3>
+                    <p class="card-balance">$50,000.00</p> 
+                    <p>Available Balance</p>
+                    <div class="card-actions">
+                        <a href="withdrawal.html">Withdraw / Transfer</a>
+                        <a href="#">Deposit</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>ADEXFIREMAN Savings Account</h3>
+                    <p class="card-balance">$12,450.50</p>
+                    <p>Current Balance</p>
+                    <div class="card-actions">
+                        <a href="#">View History</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="recent-transactions">
+                <h2>Recent Activity</h2>
+                <ul class="transaction-list">
+                    <li class="transaction-item">
+                        <div class="transaction-details">
+                            <p>Online Payment - ACME Tech</p>
+                            <small>Oct 30, 2025</small>
+                        </div>
+                        <span class="transaction-amount debit">-$500.00</span>
+                    </li>
+                    <li class="transaction-item">
+                        <div class="transaction-details">
+                            <p>Direct Deposit - Salary</p>
+                            <small>Oct 25, 2025</small>
+                        </div>
+                        <span class="transaction-amount">+$4,500.00</span>
+                    </li>
+                    <li class="transaction-item">
+                        <div class="transaction-details">
+                            <p>ATM Withdrawal - Downtown</p>
+                            <small>Oct 22, 2025</small>
+                        </div>
+                        <span class="transaction-amount debit">-$200.00</span>
+                    </li>
+                </ul>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
